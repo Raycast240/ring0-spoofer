@@ -71,7 +71,7 @@ Preflight runs first: validates PDB symbols, paging setup, SSDT slot integrity, 
 
 ## Requirements
 
-- Windows 10 1903 through 24H2/25H2
+- Windows 10 1903 through 
 - Vulnerable driver with physical memory R/W (defaults to `EBIoDispatch`, IOCTLs `0x22E008` / `0x22E00C`)
 - PDBs for your ntoskrnl.exe build
 - Admin rights
